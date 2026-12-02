@@ -1,0 +1,42 @@
+.tabela{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    border-radius: 7px;
+    box-shadow: 0 0 6px 1px;
+    .tabela-cabeca, .tabela-corpo{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+    .linha{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        background-color: var(--cor);
+        .botao{
+            color: #000045;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .botao:hover{
+            background-color: rgb(244 244 244 / 0.8);
+            border: 1px solid #000045;
+        }
+    }
+    .td{
+        display: inline-block;
+        border: 1px solid #d5d5d5;
+    }
+    @media (max-width: 440px) {
+        .td{
+            width: var(--celular);
+        }
+    }
+    @media (min-width: 441px){
+        .td{
+            width: var(--tamanho);
+        }
+    }
+
+}
