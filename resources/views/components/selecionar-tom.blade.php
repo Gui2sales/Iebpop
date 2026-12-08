@@ -10,7 +10,7 @@ new class extends Component
 
     public function alteraTom (string $novoTom): void
     {
-        $novasNotas = altera_tonalidade($this->tom, $novoTom, $this->notas);
+        $novasNotas = altera_tonalidadev2($this->tom, $novoTom, $this->notas);
         $this->tom = $novoTom;
         $this->notas = $novasNotas;
 
