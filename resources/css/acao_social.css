@@ -3,8 +3,8 @@
 }
 .formulario{
     display: grid;
-    grid-template-columns: repeat(13, minmax(0, 1fr));
-    font-size: 20px;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    font-size: 16px;
     gap: 10px;
     width: 100%;
     max-width: 100%;
@@ -23,6 +23,9 @@
     label, input, select{
         border: 1px solid #000045;
     }
+    div:hover label {
+        color: #b0d4f8;
+    }
     input, select{
         flex: 1;
         min-width: 0;
@@ -40,7 +43,7 @@
         font-weight: 800;
         width: var(--tm);
         white-space: nowrap;
-        padding: 8px 12px;
+        padding: 7px;
         background-color: darkblue;
         color: white;
         border-radius: 20px 0 0 20px;
@@ -49,5 +52,33 @@
     }
     select{
         padding: 7px;
+    }
+}
+@media (min-width: 800px){
+    .formulario{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .campo{
+        width: 49%;
+    }
+}
+@media (min-width: 1240px){
+    .campo{
+        width: 32%;
+    }
+}
+@media (min-width: 1600px){
+    .campo{
+        width: 24%;
+    }
+}
+@media (min-width: 1700px){
+    .formulario{
+        display: grid;
+        grid-template-columns: repeat(21, minmax(0, 1fr));
+    }
+    .campo{
+        width: auto;
     }
 }

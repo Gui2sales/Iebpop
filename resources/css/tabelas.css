@@ -1,8 +1,5 @@
 .tabela{
-    display: flex;
-    flex-wrap: wrap;
     width: 100%;
-    border-radius: 7px;
     box-shadow: 0 0 6px 1px;
     .tabela-cabeca, .tabela-corpo{
         display: flex;
@@ -10,9 +7,10 @@
         width: 100%;
     }
     .linha{
+        display: grid;
+        grid-template-columns: repeat(23, minmax(0, 1fr));
         width: 100%;
-        display: flex;
-        flex-wrap: wrap;
+        max-width: 100%;
         background-color: var(--cor);
         .botao{
             color: #000045;
@@ -25,18 +23,30 @@
         }
     }
     .td{
-        display: inline-block;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
         border: 1px solid #d5d5d5;
     }
     @media (max-width: 440px) {
         .td{
-            width: var(--celular);
+            grid-column: var(--celular);
         }
     }
-    @media (min-width: 441px){
+    @media (min-width: 441px) {
         .td{
-            width: var(--tamanho);
+            grid-column: var(--celular);
+        }
+    }
+    @media (min-width: 841px){
+        .td{
+            grid-column: var(--tm);
         }
     }
 
+}
+@media (max-width: 440px) {
+    .only-pc{
+        display: none !important;
+    }
 }

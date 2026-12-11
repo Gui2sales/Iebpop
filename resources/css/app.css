@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import 'tabelas.css';
 @import 'acao_social.css';
+@import 'icones.css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
@@ -13,7 +14,7 @@
 
 body{
     padding: 15px;
-    background: lightgray;
+    background: radial-gradient(circle, #ffffff, #e9e9f6, #f3f3ff);
 }
 .cifra{
     h1,h2,h3{
@@ -254,4 +255,46 @@ button:hover, a:hover{
     body{
         font-size: 18px;
     }
+}
+
+.caixa-avisos{
+    display: block;
+    position: fixed;
+    background-color: white;
+    border: 1px solid darkblue;
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    bottom: 10px;
+    right: 10px;
+}
+.caixa-flutuante{
+    position: fixed;
+    border: #000055 1px solid;
+    width: 95%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    background: whitesmoke;
+    padding: 15px;
+    max-height: 90vh;
+    overflow-y: auto;
+    .cabecalho{
+        display: flex;
+        width: 100%;
+        font-weight: bold;
+        font-size: 25px;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 20px;
+    }
+}
+.fechar{
+    margin-right: 15px;
+    color: red;
+    cursor: pointer;
+}
+.fechar:hover {
+    color: #000045;
 }

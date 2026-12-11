@@ -1,0 +1,10 @@
+
+.icone{
+    cursor: pointer;
+    width: 40px;
+    display: inline-block;
+}
+
+.check{
+    color: #16a34a;
+}
